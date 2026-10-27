@@ -1,0 +1,1 @@
+Access the mod-playerbots-auctioneer [Wiki](https://app.devin.ai/org/electrobutterfly/wiki/electrobutterfly/mod-playerbots-auctioneer)
